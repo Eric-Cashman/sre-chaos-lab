@@ -1,0 +1,3 @@
+﻿03:59:29  Stopping app
+04:01:02  Restarting app
+04:01:03  App restarted
