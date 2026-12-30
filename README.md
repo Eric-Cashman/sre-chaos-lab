@@ -3,6 +3,8 @@ A small service with monitoring, alerting and failure testing.
 
 **Stack:** Python, Docker Compose, Prometheus, Grafana, PowerShell
 
+**Demo:** https://youtu.be/hZHxUQRvhP8
+
 ## Run it
 1. `docker compose up -d --build`
 2. Open Grafana at http://localhost:3000
